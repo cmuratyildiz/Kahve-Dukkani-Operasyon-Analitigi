@@ -86,4 +86,4 @@ Bu proje **MIT Lisansı** altında lisanslanmıştır — detaylar için `LICENS
 Sorularınız, geri bildirimleriniz veya iş birlikleri için benimle iletişime geçebilirsiniz:
 
 **Çağatay Murat YILDIZ (M.Sc)**  
-[LinkedIn](https://www.linkedin.com/in/cmuratyildiz) | [GitHub](https://github.com/cmuratyildiz) | [Website](cmysoftware.com) | [Youtube](https://www.youtube.com/@cmysoftware)
+[LinkedIn](https://www.linkedin.com/in/cmuratyildiz) | [GitHub](https://github.com/cmuratyildiz) | [Web](https://cmysoftware.com) | [Youtube](https://www.youtube.com/@cmysoftware)
